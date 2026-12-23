@@ -423,6 +423,93 @@
 
 
 
+<meta content="2020-06-19 21:42:01 &#43;0800 CST" itemprop="datePublished">
+<meta content="2020-06-19 21:42:01 &#43;0800 CST" itemprop="dateModified">
+
+<div class="article-metadata">
+
+  
+  
+
+  
+  <span class="article-date">
+    
+    
+      
+    
+    <time>Jun 19, 2020</time>
+  </span>
+  
+
+  
+
+  
+  <span class="middot-divider"></span>
+  <span class="article-reading-time">
+    49 min read
+  </span>
+  
+
+  
+  
+
+  
+
+  
+
+</div>
+
+  
+
+  
+  
+  
+
+  <h3 class="article-title mb-1 mt-3" itemprop="name">
+    <a href="/post/cmp-onecloud-all-in-one-setup-from-source-code/" itemprop="url">从源代码构建Onecloud</a>
+  </h3>
+
+  
+  <div class="article-style" itemprop="articleBody">
+    系统设置 /etc/yum.conf
+obsoletes=0  obsoletes=1: 安装k8s 1.15.8会报一个依赖错误
+安装ansible sudo yum install epel-release sudo yum install python-pip pip install ansible  安装kubelet（可选） OCADM创建K8S的前提条件是kebelet正常工作
+安装kubelet
+OCBOOT git clone https://github.com/yunionio/ocboot.git cd ocboot ./run.py ./config-allinone.yml  allinone.yml
+mariadb_node: use_local: true hostname: 192.168.137.190 user: root db_user: root db_password: qwe123 primary_master_node: #master_node: use_local: true hostname: 192.168.137.190 user: root db_host: 192.168.137.190 db_user: root db_password: qwe123 onecloud_user: demo onecloud_user_password: demo@123 controlplane_host: 192.168.137.190 controlplane_port: &quot;6443&quot; as_host: true registry_mirrors: - https://lje6zxpk.
+  </div>
+  
+
+  
+
+</div>
+
+    
+  
+    
+      
+
+
+
+
+
+
+  
+
+
+
+
+
+  
+
+
+<div class="card-simple" itemscope itemtype="http://schema.org/BlogPosting">
+
+  
+    
+
+
+
 <meta content="2020-06-16 13:20:58 &#43;0800 CST" itemprop="datePublished">
 <meta content="2020-06-16 13:20:58 &#43;0800 CST" itemprop="dateModified">
 
@@ -2291,90 +2378,6 @@ ConcurrentSkipListMap优点：
 更新后VPC
 While Hyperplane still uses a cross account network interface, it provides the following benefits for Lambda within a VPC:
  Reduced latency when a function is invoked by using pre-created network interfaces. The network interface is created when the Lambda function is initially created. Network interfaces are shared across functions with the same security group:subnet combination Function scaling is no longer bound to the number of network interfaces  While the new changes make it more conducive for developers to connect Lambda functions to VPCs, the basic architecture doesn’t change in terms of your VPC.
-  </div>
-  
-
-  
-
-</div>
-
-    
-  
-    
-      
-
-
-
-
-
-
-  
-
-
-
-
-
-  
-
-
-<div class="card-simple" itemscope itemtype="http://schema.org/BlogPosting">
-
-  
-    
-
-
-
-<meta content="2019-12-13 14:37:36 &#43;0800 CST" itemprop="datePublished">
-<meta content="2019-12-13 14:37:36 &#43;0800 CST" itemprop="dateModified">
-
-<div class="article-metadata">
-
-  
-  
-
-  
-  <span class="article-date">
-    
-    
-      
-    
-    <time>Dec 13, 2019</time>
-  </span>
-  
-
-  
-
-  
-  <span class="middot-divider"></span>
-  <span class="article-reading-time">
-    1 min read
-  </span>
-  
-
-  
-  
-
-  
-
-  
-
-</div>
-
-  
-
-  
-  
-  
-
-  <h3 class="article-title mb-1 mt-3" itemprop="name">
-    <a href="/post/machine-learning-notes/" itemprop="url">Machine Learning Notes</a>
-  </h3>
-
-  
-  <div class="article-style" itemprop="articleBody">
-    <p>Machine learning is the study of powerful techniques that can learn from experience.
-As a machine learning algorithm accumulates more experience, typically in the form of observational data or interactions with an environment, its performance improves</p>
-
   </div>
   
 
